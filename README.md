@@ -7,7 +7,7 @@ Page web autonome pour tirer au sort une équipe de 1 à 6 Pokémon.
 - Tirage aléatoire sans doublon, avec une taille d'équipe réglable de 1 à 6.
 - Filtres par nom, type, génération et statut légendaire.
 - Huit ambiances à thème : Kanto, légendaires, feu & foudre, eau & glace, nature & insecte, dragon & fée et starters.
-- Deux équipes pour sélectionner un Pokémon de chaque côté et confirmer un échange.
+- Remplacement manuel : clique sur un Pokémon de ta team, puis choisis son remplaçant dans le Pokédex avec une recherche et un filtre de génération.
 - Sauvegarde des teams favorites dans le `localStorage` du navigateur, avec rechargement et suppression.
 - Images Pokémon avec repli visuel si la connexion aux sprites est indisponible.
 
@@ -27,4 +27,4 @@ Puis ouvrez `http://localhost:8000`.
 npm test
 ```
 
-Les tests couvrent le tirage, les filtres, les thèmes, les échanges et la structure des teams sauvegardées. Aucune dépendance externe n'est nécessaire pour l'application ou les tests.
+Les tests couvrent le tirage, les filtres, les thèmes, le remplacement manuel et la structure des teams sauvegardées. Aucune dépendance externe n'est nécessaire pour l'application ou les tests.

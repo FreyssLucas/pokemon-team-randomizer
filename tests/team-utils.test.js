@@ -1,7 +1,7 @@
 const test = require("node:test");
 const assert = require("node:assert/strict");
 const { pokemon, themes } = require("../data.js");
-const { normalizeText, filterPokemon, drawTeam, swapPokemon, createSavedTeam } = require("../team-utils.js");
+const { normalizeText, filterPokemon, drawTeam, replacePokemon, createSavedTeam } = require("../team-utils.js");
 
 test("normalizeText ignore les accents et la casse", () => {
   assert.equal(normalizeText("  Électhor  "), "electhor");
@@ -43,17 +43,21 @@ test("every theme has enough Pokémon for a full team", () => {
   }
 });
 
-test("swapPokemon exchanges both teams without mutating the inputs", () => {
-  const teamA = [pokemon[0], pokemon[1]];
-  const teamB = [pokemon[2], pokemon[3]];
-  const originalA = [...teamA];
-  const originalB = [...teamB];
-  const result = swapPokemon(teamA, teamB, 0, 1);
-  assert.deepEqual(teamA, originalA);
-  assert.deepEqual(teamB, originalB);
-  assert.equal(result.teamA[0], teamB[1]);
-  assert.equal(result.teamB[1], teamA[0]);
-  assert.throws(() => swapPokemon(teamA, teamB, 99, 0), RangeError);
+test("replacePokemon manually replaces one member without mutating the team", () => {
+  const team = [pokemon[0], pokemon[1], pokemon[2]];
+  const original = [...team];
+  const result = replacePokemon(team, 1, pokemon[3]);
+  assert.deepEqual(team, original);
+  assert.equal(result.length, 3);
+  assert.equal(result[0], team[0]);
+  assert.equal(result[1], pokemon[3]);
+  assert.equal(result[2], team[2]);
+});
+
+test("replacePokemon rejects invalid indexes and duplicate members", () => {
+  const team = [pokemon[0], pokemon[1]];
+  assert.throws(() => replacePokemon(team, 99, pokemon[2]), RangeError);
+  assert.throws(() => replacePokemon(team, 0, pokemon[1]), /déjà dans l'équipe/);
 });
 
 test("createSavedTeam stores only the information needed to restore a team", () => {
