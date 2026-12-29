@@ -46,6 +46,13 @@
     return shuffled.slice(0, Math.min(requested, shuffled.length));
   }
 
+  function spriteUrl(pokemonItem) {
+    if (!pokemonItem || !Number.isInteger(pokemonItem.id) || pokemonItem.id <= 0) {
+      throw new TypeError("Pokémon invalide pour construire l'URL du sprite");
+    }
+    return `https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/${pokemonItem.id}.png`;
+  }
+
   function replacePokemon(team, index, replacement) {
     if (!Number.isInteger(index) || index < 0 || index >= team.length) throw new RangeError("Remplacement invalide");
     if (!replacement || !Number.isInteger(replacement.id)) throw new TypeError("Pokémon de remplacement invalide");
@@ -65,5 +72,5 @@
     };
   }
 
-  return { normalizeText, filterPokemon, drawTeam, replacePokemon, createSavedTeam };
+  return { normalizeText, filterPokemon, drawTeam, spriteUrl, replacePokemon, createSavedTeam };
 });

@@ -1,0 +1,1951 @@
+{
+  "source": "PokeAPI",
+  "sourceCommit": "acf7a9d3a061c6865648e8dc6ce970ae664962fc",
+  "language": "fr",
+  "pokemon": {
+    "1": {
+      "name": "Bulbizarre",
+      "types": [
+        "grass",
+        "poison"
+      ],
+      "generation": 1,
+      "legendary": false
+    },
+    "4": {
+      "name": "Salamèche",
+      "types": [
+        "fire"
+      ],
+      "generation": 1,
+      "legendary": false
+    },
+    "5": {
+      "name": "Reptincel",
+      "types": [
+        "fire"
+      ],
+      "generation": 1,
+      "legendary": false
+    },
+    "6": {
+      "name": "Dracaufeu",
+      "types": [
+        "fire",
+        "flying"
+      ],
+      "generation": 1,
+      "legendary": false
+    },
+    "7": {
+      "name": "Carapuce",
+      "types": [
+        "water"
+      ],
+      "generation": 1,
+      "legendary": false
+    },
+    "8": {
+      "name": "Carabaffe",
+      "types": [
+        "water"
+      ],
+      "generation": 1,
+      "legendary": false
+    },
+    "9": {
+      "name": "Tortank",
+      "types": [
+        "water"
+      ],
+      "generation": 1,
+      "legendary": false
+    },
+    "25": {
+      "name": "Pikachu",
+      "types": [
+        "electric"
+      ],
+      "generation": 1,
+      "legendary": false
+    },
+    "26": {
+      "name": "Raichu",
+      "types": [
+        "electric"
+      ],
+      "generation": 1,
+      "legendary": false
+    },
+    "37": {
+      "name": "Goupix",
+      "types": [
+        "fire"
+      ],
+      "generation": 1,
+      "legendary": false
+    },
+    "38": {
+      "name": "Feunard",
+      "types": [
+        "fire"
+      ],
+      "generation": 1,
+      "legendary": false
+    },
+    "39": {
+      "name": "Rondoudou",
+      "types": [
+        "normal",
+        "fairy"
+      ],
+      "generation": 1,
+      "legendary": false
+    },
+    "40": {
+      "name": "Grodoudou",
+      "types": [
+        "normal",
+        "fairy"
+      ],
+      "generation": 1,
+      "legendary": false
+    },
+    "43": {
+      "name": "Mystherbe",
+      "types": [
+        "grass",
+        "poison"
+      ],
+      "generation": 1,
+      "legendary": false
+    },
+    "44": {
+      "name": "Ortide",
+      "types": [
+        "grass",
+        "poison"
+      ],
+      "generation": 1,
+      "legendary": false
+    },
+    "54": {
+      "name": "Psykokwak",
+      "types": [
+        "water"
+      ],
+      "generation": 1,
+      "legendary": false
+    },
+    "55": {
+      "name": "Akwakwak",
+      "types": [
+        "water"
+      ],
+      "generation": 1,
+      "legendary": false
+    },
+    "58": {
+      "name": "Caninos",
+      "types": [
+        "fire"
+      ],
+      "generation": 1,
+      "legendary": false
+    },
+    "59": {
+      "name": "Arcanin",
+      "types": [
+        "fire"
+      ],
+      "generation": 1,
+      "legendary": false
+    },
+    "63": {
+      "name": "Abra",
+      "types": [
+        "psychic"
+      ],
+      "generation": 1,
+      "legendary": false
+    },
+    "64": {
+      "name": "Kadabra",
+      "types": [
+        "psychic"
+      ],
+      "generation": 1,
+      "legendary": false
+    },
+    "65": {
+      "name": "Alakazam",
+      "types": [
+        "psychic"
+      ],
+      "generation": 1,
+      "legendary": false
+    },
+    "66": {
+      "name": "Machoc",
+      "types": [
+        "fighting"
+      ],
+      "generation": 1,
+      "legendary": false
+    },
+    "67": {
+      "name": "Machopeur",
+      "types": [
+        "fighting"
+      ],
+      "generation": 1,
+      "legendary": false
+    },
+    "68": {
+      "name": "Mackogneur",
+      "types": [
+        "fighting"
+      ],
+      "generation": 1,
+      "legendary": false
+    },
+    "74": {
+      "name": "Racaillou",
+      "types": [
+        "rock",
+        "ground"
+      ],
+      "generation": 1,
+      "legendary": false
+    },
+    "75": {
+      "name": "Gravalanch",
+      "types": [
+        "rock",
+        "ground"
+      ],
+      "generation": 1,
+      "legendary": false
+    },
+    "76": {
+      "name": "Grolem",
+      "types": [
+        "rock",
+        "ground"
+      ],
+      "generation": 1,
+      "legendary": false
+    },
+    "81": {
+      "name": "Magnéti",
+      "types": [
+        "electric",
+        "steel"
+      ],
+      "generation": 1,
+      "legendary": false
+    },
+    "82": {
+      "name": "Magnéton",
+      "types": [
+        "electric",
+        "steel"
+      ],
+      "generation": 1,
+      "legendary": false
+    },
+    "83": {
+      "name": "Canarticho",
+      "types": [
+        "normal",
+        "flying"
+      ],
+      "generation": 1,
+      "legendary": false
+    },
+    "86": {
+      "name": "Otaria",
+      "types": [
+        "water"
+      ],
+      "generation": 1,
+      "legendary": false
+    },
+    "87": {
+      "name": "Lamantine",
+      "types": [
+        "water",
+        "ice"
+      ],
+      "generation": 1,
+      "legendary": false
+    },
+    "90": {
+      "name": "Kokiyas",
+      "types": [
+        "water"
+      ],
+      "generation": 1,
+      "legendary": false
+    },
+    "91": {
+      "name": "Crustabri",
+      "types": [
+        "water",
+        "ice"
+      ],
+      "generation": 1,
+      "legendary": false
+    },
+    "92": {
+      "name": "Fantominus",
+      "types": [
+        "ghost",
+        "poison"
+      ],
+      "generation": 1,
+      "legendary": false
+    },
+    "93": {
+      "name": "Spectrum",
+      "types": [
+        "ghost",
+        "poison"
+      ],
+      "generation": 1,
+      "legendary": false
+    },
+    "94": {
+      "name": "Ectoplasma",
+      "types": [
+        "ghost",
+        "poison"
+      ],
+      "generation": 1,
+      "legendary": false
+    },
+    "95": {
+      "name": "Onix",
+      "types": [
+        "rock",
+        "ground"
+      ],
+      "generation": 1,
+      "legendary": false
+    },
+    "96": {
+      "name": "Soporifik",
+      "types": [
+        "psychic"
+      ],
+      "generation": 1,
+      "legendary": false
+    },
+    "97": {
+      "name": "Hypnomade",
+      "types": [
+        "psychic"
+      ],
+      "generation": 1,
+      "legendary": false
+    },
+    "100": {
+      "name": "Voltorbe",
+      "types": [
+        "electric"
+      ],
+      "generation": 1,
+      "legendary": false
+    },
+    "101": {
+      "name": "Électrode",
+      "types": [
+        "electric"
+      ],
+      "generation": 1,
+      "legendary": false
+    },
+    "123": {
+      "name": "Insécateur",
+      "types": [
+        "bug",
+        "flying"
+      ],
+      "generation": 1,
+      "legendary": false
+    },
+    "124": {
+      "name": "Lippoutou",
+      "types": [
+        "ice",
+        "psychic"
+      ],
+      "generation": 1,
+      "legendary": false
+    },
+    "125": {
+      "name": "Élektek",
+      "types": [
+        "electric"
+      ],
+      "generation": 1,
+      "legendary": false
+    },
+    "126": {
+      "name": "Magmar",
+      "types": [
+        "fire"
+      ],
+      "generation": 1,
+      "legendary": false
+    },
+    "128": {
+      "name": "Tauros",
+      "types": [
+        "normal"
+      ],
+      "generation": 1,
+      "legendary": false
+    },
+    "129": {
+      "name": "Magicarpe",
+      "types": [
+        "water"
+      ],
+      "generation": 1,
+      "legendary": false
+    },
+    "130": {
+      "name": "Léviator",
+      "types": [
+        "water",
+        "flying"
+      ],
+      "generation": 1,
+      "legendary": false
+    },
+    "131": {
+      "name": "Lokhlass",
+      "types": [
+        "water",
+        "ice"
+      ],
+      "generation": 1,
+      "legendary": false
+    },
+    "132": {
+      "name": "Métamorph",
+      "types": [
+        "normal"
+      ],
+      "generation": 1,
+      "legendary": false
+    },
+    "133": {
+      "name": "Évoli",
+      "types": [
+        "normal"
+      ],
+      "generation": 1,
+      "legendary": false
+    },
+    "134": {
+      "name": "Aquali",
+      "types": [
+        "water"
+      ],
+      "generation": 1,
+      "legendary": false
+    },
+    "135": {
+      "name": "Voltali",
+      "types": [
+        "electric"
+      ],
+      "generation": 1,
+      "legendary": false
+    },
+    "136": {
+      "name": "Pyroli",
+      "types": [
+        "fire"
+      ],
+      "generation": 1,
+      "legendary": false
+    },
+    "137": {
+      "name": "Porygon",
+      "types": [
+        "normal"
+      ],
+      "generation": 1,
+      "legendary": false
+    },
+    "138": {
+      "name": "Amonita",
+      "types": [
+        "rock",
+        "water"
+      ],
+      "generation": 1,
+      "legendary": false
+    },
+    "139": {
+      "name": "Amonistar",
+      "types": [
+        "rock",
+        "water"
+      ],
+      "generation": 1,
+      "legendary": false
+    },
+    "140": {
+      "name": "Kabuto",
+      "types": [
+        "rock",
+        "water"
+      ],
+      "generation": 1,
+      "legendary": false
+    },
+    "141": {
+      "name": "Kabutops",
+      "types": [
+        "rock",
+        "water"
+      ],
+      "generation": 1,
+      "legendary": false
+    },
+    "142": {
+      "name": "Ptéra",
+      "types": [
+        "rock",
+        "flying"
+      ],
+      "generation": 1,
+      "legendary": false
+    },
+    "143": {
+      "name": "Ronflex",
+      "types": [
+        "normal"
+      ],
+      "generation": 1,
+      "legendary": false
+    },
+    "144": {
+      "name": "Artikodin",
+      "types": [
+        "ice",
+        "flying"
+      ],
+      "generation": 1,
+      "legendary": true
+    },
+    "145": {
+      "name": "Électhor",
+      "types": [
+        "electric",
+        "flying"
+      ],
+      "generation": 1,
+      "legendary": true
+    },
+    "146": {
+      "name": "Sulfura",
+      "types": [
+        "fire",
+        "flying"
+      ],
+      "generation": 1,
+      "legendary": true
+    },
+    "147": {
+      "name": "Minidraco",
+      "types": [
+        "dragon"
+      ],
+      "generation": 1,
+      "legendary": false
+    },
+    "148": {
+      "name": "Draco",
+      "types": [
+        "dragon"
+      ],
+      "generation": 1,
+      "legendary": false
+    },
+    "149": {
+      "name": "Dracolosse",
+      "types": [
+        "dragon",
+        "flying"
+      ],
+      "generation": 1,
+      "legendary": false
+    },
+    "150": {
+      "name": "Mewtwo",
+      "types": [
+        "psychic"
+      ],
+      "generation": 1,
+      "legendary": true
+    },
+    "151": {
+      "name": "Mew",
+      "types": [
+        "psychic"
+      ],
+      "generation": 1,
+      "legendary": true
+    },
+    "155": {
+      "name": "Héricendre",
+      "types": [
+        "fire"
+      ],
+      "generation": 2,
+      "legendary": false
+    },
+    "156": {
+      "name": "Feurisson",
+      "types": [
+        "fire"
+      ],
+      "generation": 2,
+      "legendary": false
+    },
+    "157": {
+      "name": "Typhlosion",
+      "types": [
+        "fire"
+      ],
+      "generation": 2,
+      "legendary": false
+    },
+    "158": {
+      "name": "Kaiminus",
+      "types": [
+        "water"
+      ],
+      "generation": 2,
+      "legendary": false
+    },
+    "159": {
+      "name": "Crocrodil",
+      "types": [
+        "water"
+      ],
+      "generation": 2,
+      "legendary": false
+    },
+    "160": {
+      "name": "Aligatueur",
+      "types": [
+        "water"
+      ],
+      "generation": 2,
+      "legendary": false
+    },
+    "172": {
+      "name": "Pichu",
+      "types": [
+        "electric"
+      ],
+      "generation": 2,
+      "legendary": false
+    },
+    "175": {
+      "name": "Togepi",
+      "types": [
+        "fairy"
+      ],
+      "generation": 2,
+      "legendary": false
+    },
+    "176": {
+      "name": "Togetic",
+      "types": [
+        "fairy",
+        "flying"
+      ],
+      "generation": 2,
+      "legendary": false
+    },
+    "183": {
+      "name": "Marill",
+      "types": [
+        "water",
+        "fairy"
+      ],
+      "generation": 2,
+      "legendary": false
+    },
+    "184": {
+      "name": "Azumarill",
+      "types": [
+        "water",
+        "fairy"
+      ],
+      "generation": 2,
+      "legendary": false
+    },
+    "196": {
+      "name": "Mentali",
+      "types": [
+        "psychic"
+      ],
+      "generation": 2,
+      "legendary": false
+    },
+    "197": {
+      "name": "Noctali",
+      "types": [
+        "dark"
+      ],
+      "generation": 2,
+      "legendary": false
+    },
+    "212": {
+      "name": "Cizayox",
+      "types": [
+        "bug",
+        "steel"
+      ],
+      "generation": 2,
+      "legendary": false
+    },
+    "226": {
+      "name": "Démanta",
+      "types": [
+        "water",
+        "flying"
+      ],
+      "generation": 2,
+      "legendary": false
+    },
+    "227": {
+      "name": "Airmure",
+      "types": [
+        "steel",
+        "flying"
+      ],
+      "generation": 2,
+      "legendary": false
+    },
+    "243": {
+      "name": "Raikou",
+      "types": [
+        "electric"
+      ],
+      "generation": 2,
+      "legendary": true
+    },
+    "244": {
+      "name": "Entei",
+      "types": [
+        "fire"
+      ],
+      "generation": 2,
+      "legendary": true
+    },
+    "245": {
+      "name": "Suicune",
+      "types": [
+        "water"
+      ],
+      "generation": 2,
+      "legendary": true
+    },
+    "249": {
+      "name": "Lugia",
+      "types": [
+        "psychic",
+        "flying"
+      ],
+      "generation": 2,
+      "legendary": true
+    },
+    "250": {
+      "name": "Ho-Oh",
+      "types": [
+        "fire",
+        "flying"
+      ],
+      "generation": 2,
+      "legendary": true
+    },
+    "251": {
+      "name": "Celebi",
+      "types": [
+        "psychic",
+        "grass"
+      ],
+      "generation": 2,
+      "legendary": true
+    },
+    "252": {
+      "name": "Arcko",
+      "types": [
+        "grass"
+      ],
+      "generation": 3,
+      "legendary": false
+    },
+    "253": {
+      "name": "Massko",
+      "types": [
+        "grass"
+      ],
+      "generation": 3,
+      "legendary": false
+    },
+    "254": {
+      "name": "Jungko",
+      "types": [
+        "grass"
+      ],
+      "generation": 3,
+      "legendary": false
+    },
+    "255": {
+      "name": "Poussifeu",
+      "types": [
+        "fire"
+      ],
+      "generation": 3,
+      "legendary": false
+    },
+    "256": {
+      "name": "Galifeu",
+      "types": [
+        "fire",
+        "fighting"
+      ],
+      "generation": 3,
+      "legendary": false
+    },
+    "257": {
+      "name": "Braségali",
+      "types": [
+        "fire",
+        "fighting"
+      ],
+      "generation": 3,
+      "legendary": false
+    },
+    "258": {
+      "name": "Gobou",
+      "types": [
+        "water"
+      ],
+      "generation": 3,
+      "legendary": false
+    },
+    "259": {
+      "name": "Flobio",
+      "types": [
+        "water",
+        "ground"
+      ],
+      "generation": 3,
+      "legendary": false
+    },
+    "260": {
+      "name": "Laggron",
+      "types": [
+        "water",
+        "ground"
+      ],
+      "generation": 3,
+      "legendary": false
+    },
+    "280": {
+      "name": "Tarsal",
+      "types": [
+        "psychic",
+        "fairy"
+      ],
+      "generation": 3,
+      "legendary": false
+    },
+    "281": {
+      "name": "Kirlia",
+      "types": [
+        "psychic",
+        "fairy"
+      ],
+      "generation": 3,
+      "legendary": false
+    },
+    "282": {
+      "name": "Gardevoir",
+      "types": [
+        "psychic",
+        "fairy"
+      ],
+      "generation": 3,
+      "legendary": false
+    },
+    "327": {
+      "name": "Spinda",
+      "types": [
+        "normal"
+      ],
+      "generation": 3,
+      "legendary": false
+    },
+    "334": {
+      "name": "Altaria",
+      "types": [
+        "dragon",
+        "flying"
+      ],
+      "generation": 3,
+      "legendary": false
+    },
+    "337": {
+      "name": "Séléroc",
+      "types": [
+        "rock",
+        "psychic"
+      ],
+      "generation": 3,
+      "legendary": false
+    },
+    "338": {
+      "name": "Solaroc",
+      "types": [
+        "rock",
+        "psychic"
+      ],
+      "generation": 3,
+      "legendary": false
+    },
+    "350": {
+      "name": "Milobellus",
+      "types": [
+        "water"
+      ],
+      "generation": 3,
+      "legendary": false
+    },
+    "352": {
+      "name": "Kecleon",
+      "types": [
+        "normal"
+      ],
+      "generation": 3,
+      "legendary": false
+    },
+    "357": {
+      "name": "Tropius",
+      "types": [
+        "grass",
+        "flying"
+      ],
+      "generation": 3,
+      "legendary": false
+    },
+    "359": {
+      "name": "Absol",
+      "types": [
+        "dark"
+      ],
+      "generation": 3,
+      "legendary": false
+    },
+    "375": {
+      "name": "Métang",
+      "types": [
+        "steel",
+        "psychic"
+      ],
+      "generation": 3,
+      "legendary": false
+    },
+    "376": {
+      "name": "Métalosse",
+      "types": [
+        "steel",
+        "psychic"
+      ],
+      "generation": 3,
+      "legendary": false
+    },
+    "377": {
+      "name": "Regirock",
+      "types": [
+        "rock"
+      ],
+      "generation": 3,
+      "legendary": true
+    },
+    "378": {
+      "name": "Regice",
+      "types": [
+        "ice"
+      ],
+      "generation": 3,
+      "legendary": true
+    },
+    "379": {
+      "name": "Registeel",
+      "types": [
+        "steel"
+      ],
+      "generation": 3,
+      "legendary": true
+    },
+    "380": {
+      "name": "Latias",
+      "types": [
+        "dragon",
+        "psychic"
+      ],
+      "generation": 3,
+      "legendary": true
+    },
+    "381": {
+      "name": "Latios",
+      "types": [
+        "dragon",
+        "psychic"
+      ],
+      "generation": 3,
+      "legendary": true
+    },
+    "382": {
+      "name": "Kyogre",
+      "types": [
+        "water"
+      ],
+      "generation": 3,
+      "legendary": true
+    },
+    "383": {
+      "name": "Groudon",
+      "types": [
+        "ground"
+      ],
+      "generation": 3,
+      "legendary": true
+    },
+    "384": {
+      "name": "Rayquaza",
+      "types": [
+        "dragon",
+        "flying"
+      ],
+      "generation": 3,
+      "legendary": true
+    },
+    "385": {
+      "name": "Jirachi",
+      "types": [
+        "steel",
+        "psychic"
+      ],
+      "generation": 3,
+      "legendary": true
+    },
+    "399": {
+      "name": "Keunotor",
+      "types": [
+        "normal"
+      ],
+      "generation": 4,
+      "legendary": false
+    },
+    "400": {
+      "name": "Castorno",
+      "types": [
+        "normal",
+        "water"
+      ],
+      "generation": 4,
+      "legendary": false
+    },
+    "402": {
+      "name": "Mélokrik",
+      "types": [
+        "bug"
+      ],
+      "generation": 4,
+      "legendary": false
+    },
+    "403": {
+      "name": "Lixy",
+      "types": [
+        "electric"
+      ],
+      "generation": 4,
+      "legendary": false
+    },
+    "404": {
+      "name": "Luxio",
+      "types": [
+        "electric"
+      ],
+      "generation": 4,
+      "legendary": false
+    },
+    "416": {
+      "name": "Apireine",
+      "types": [
+        "bug",
+        "flying"
+      ],
+      "generation": 4,
+      "legendary": false
+    },
+    "448": {
+      "name": "Lucario",
+      "types": [
+        "fighting",
+        "steel"
+      ],
+      "generation": 4,
+      "legendary": false
+    },
+    "449": {
+      "name": "Hippopotas",
+      "types": [
+        "ground"
+      ],
+      "generation": 4,
+      "legendary": false
+    },
+    "467": {
+      "name": "Maganon",
+      "types": [
+        "fire"
+      ],
+      "generation": 4,
+      "legendary": false
+    },
+    "470": {
+      "name": "Phyllali",
+      "types": [
+        "grass"
+      ],
+      "generation": 4,
+      "legendary": false
+    },
+    "483": {
+      "name": "Dialga",
+      "types": [
+        "steel",
+        "dragon"
+      ],
+      "generation": 4,
+      "legendary": true
+    },
+    "484": {
+      "name": "Palkia",
+      "types": [
+        "water",
+        "dragon"
+      ],
+      "generation": 4,
+      "legendary": true
+    },
+    "485": {
+      "name": "Heatran",
+      "types": [
+        "fire",
+        "steel"
+      ],
+      "generation": 4,
+      "legendary": true
+    },
+    "486": {
+      "name": "Regigigas",
+      "types": [
+        "normal"
+      ],
+      "generation": 4,
+      "legendary": true
+    },
+    "487": {
+      "name": "Giratina",
+      "types": [
+        "ghost",
+        "dragon"
+      ],
+      "generation": 4,
+      "legendary": true
+    },
+    "488": {
+      "name": "Cresselia",
+      "types": [
+        "psychic"
+      ],
+      "generation": 4,
+      "legendary": true
+    },
+    "490": {
+      "name": "Manaphy",
+      "types": [
+        "water"
+      ],
+      "generation": 4,
+      "legendary": true
+    },
+    "491": {
+      "name": "Darkrai",
+      "types": [
+        "dark"
+      ],
+      "generation": 4,
+      "legendary": true
+    },
+    "492": {
+      "name": "Shaymin",
+      "types": [
+        "grass"
+      ],
+      "generation": 4,
+      "legendary": true
+    },
+    "493": {
+      "name": "Arceus",
+      "types": [
+        "normal"
+      ],
+      "generation": 4,
+      "legendary": true
+    },
+    "501": {
+      "name": "Moustillon",
+      "types": [
+        "water"
+      ],
+      "generation": 5,
+      "legendary": false
+    },
+    "502": {
+      "name": "Mateloutre",
+      "types": [
+        "water"
+      ],
+      "generation": 5,
+      "legendary": false
+    },
+    "503": {
+      "name": "Clamiral",
+      "types": [
+        "water"
+      ],
+      "generation": 5,
+      "legendary": false
+    },
+    "575": {
+      "name": "Mesmérella",
+      "types": [
+        "psychic"
+      ],
+      "generation": 5,
+      "legendary": false
+    },
+    "561": {
+      "name": "Cryptéro",
+      "types": [
+        "psychic",
+        "flying"
+      ],
+      "generation": 5,
+      "legendary": false
+    },
+    "581": {
+      "name": "Lakmécygne",
+      "types": [
+        "water",
+        "flying"
+      ],
+      "generation": 5,
+      "legendary": false
+    },
+    "582": {
+      "name": "Sorbébé",
+      "types": [
+        "ice"
+      ],
+      "generation": 5,
+      "legendary": false
+    },
+    "583": {
+      "name": "Sorboul",
+      "types": [
+        "ice"
+      ],
+      "generation": 5,
+      "legendary": false
+    },
+    "597": {
+      "name": "Grindur",
+      "types": [
+        "grass",
+        "steel"
+      ],
+      "generation": 5,
+      "legendary": false
+    },
+    "599": {
+      "name": "Tic",
+      "types": [
+        "steel"
+      ],
+      "generation": 5,
+      "legendary": false
+    },
+    "600": {
+      "name": "Clic",
+      "types": [
+        "steel"
+      ],
+      "generation": 5,
+      "legendary": false
+    },
+    "637": {
+      "name": "Pyrax",
+      "types": [
+        "bug",
+        "fire"
+      ],
+      "generation": 5,
+      "legendary": false
+    },
+    "638": {
+      "name": "Cobaltium",
+      "types": [
+        "steel",
+        "fighting"
+      ],
+      "generation": 5,
+      "legendary": true
+    },
+    "639": {
+      "name": "Terrakium",
+      "types": [
+        "rock",
+        "fighting"
+      ],
+      "generation": 5,
+      "legendary": true
+    },
+    "640": {
+      "name": "Viridium",
+      "types": [
+        "grass",
+        "fighting"
+      ],
+      "generation": 5,
+      "legendary": true
+    },
+    "641": {
+      "name": "Boréas",
+      "types": [
+        "flying"
+      ],
+      "generation": 5,
+      "legendary": true
+    },
+    "642": {
+      "name": "Fulguris",
+      "types": [
+        "electric",
+        "flying"
+      ],
+      "generation": 5,
+      "legendary": true
+    },
+    "643": {
+      "name": "Reshiram",
+      "types": [
+        "dragon",
+        "fire"
+      ],
+      "generation": 5,
+      "legendary": true
+    },
+    "644": {
+      "name": "Zekrom",
+      "types": [
+        "dragon",
+        "electric"
+      ],
+      "generation": 5,
+      "legendary": true
+    },
+    "645": {
+      "name": "Démétéros",
+      "types": [
+        "ground",
+        "flying"
+      ],
+      "generation": 5,
+      "legendary": true
+    },
+    "646": {
+      "name": "Kyurem",
+      "types": [
+        "dragon",
+        "ice"
+      ],
+      "generation": 5,
+      "legendary": true
+    },
+    "647": {
+      "name": "Keldeo",
+      "types": [
+        "water",
+        "fighting"
+      ],
+      "generation": 5,
+      "legendary": true
+    },
+    "648": {
+      "name": "Meloetta",
+      "types": [
+        "normal",
+        "psychic"
+      ],
+      "generation": 5,
+      "legendary": true
+    },
+    "655": {
+      "name": "Goupelin",
+      "types": [
+        "fire",
+        "psychic"
+      ],
+      "generation": 6,
+      "legendary": false
+    },
+    "657": {
+      "name": "Croâporal",
+      "types": [
+        "water"
+      ],
+      "generation": 6,
+      "legendary": false
+    },
+    "676": {
+      "name": "Couafarel",
+      "types": [
+        "normal"
+      ],
+      "generation": 6,
+      "legendary": false
+    },
+    "699": {
+      "name": "Dragmara",
+      "types": [
+        "rock",
+        "ice"
+      ],
+      "generation": 6,
+      "legendary": false
+    },
+    "701": {
+      "name": "Brutalibré",
+      "types": [
+        "fighting",
+        "flying"
+      ],
+      "generation": 6,
+      "legendary": false
+    },
+    "702": {
+      "name": "Dedenne",
+      "types": [
+        "electric",
+        "fairy"
+      ],
+      "generation": 6,
+      "legendary": false
+    },
+    "705": {
+      "name": "Colimucus",
+      "types": [
+        "dragon"
+      ],
+      "generation": 6,
+      "legendary": false
+    },
+    "706": {
+      "name": "Muplodocus",
+      "types": [
+        "dragon"
+      ],
+      "generation": 6,
+      "legendary": false
+    },
+    "712": {
+      "name": "Grelaçon",
+      "types": [
+        "ice"
+      ],
+      "generation": 6,
+      "legendary": false
+    },
+    "713": {
+      "name": "Séracrawl",
+      "types": [
+        "ice"
+      ],
+      "generation": 6,
+      "legendary": false
+    },
+    "714": {
+      "name": "Sonistrelle",
+      "types": [
+        "flying",
+        "dragon"
+      ],
+      "generation": 6,
+      "legendary": false
+    },
+    "715": {
+      "name": "Bruyverne",
+      "types": [
+        "flying",
+        "dragon"
+      ],
+      "generation": 6,
+      "legendary": false
+    },
+    "716": {
+      "name": "Xerneas",
+      "types": [
+        "fairy"
+      ],
+      "generation": 6,
+      "legendary": true
+    },
+    "717": {
+      "name": "Yveltal",
+      "types": [
+        "dark",
+        "flying"
+      ],
+      "generation": 6,
+      "legendary": true
+    },
+    "718": {
+      "name": "Zygarde",
+      "types": [
+        "dragon",
+        "ground"
+      ],
+      "generation": 6,
+      "legendary": true
+    },
+    "719": {
+      "name": "Diancie",
+      "types": [
+        "rock",
+        "fairy"
+      ],
+      "generation": 6,
+      "legendary": true
+    },
+    "726": {
+      "name": "Matoufeu",
+      "types": [
+        "fire"
+      ],
+      "generation": 7,
+      "legendary": false
+    },
+    "728": {
+      "name": "Otaquin",
+      "types": [
+        "water"
+      ],
+      "generation": 7,
+      "legendary": false
+    },
+    "742": {
+      "name": "Bombydou",
+      "types": [
+        "bug",
+        "fairy"
+      ],
+      "generation": 7,
+      "legendary": false
+    },
+    "748": {
+      "name": "Prédastérie",
+      "types": [
+        "poison",
+        "water"
+      ],
+      "generation": 7,
+      "legendary": false
+    },
+    "752": {
+      "name": "Tarenbulle",
+      "types": [
+        "water",
+        "bug"
+      ],
+      "generation": 7,
+      "legendary": false
+    },
+    "758": {
+      "name": "Malamandre",
+      "types": [
+        "poison",
+        "fire"
+      ],
+      "generation": 7,
+      "legendary": false
+    },
+    "759": {
+      "name": "Nounourson",
+      "types": [
+        "normal",
+        "fighting"
+      ],
+      "generation": 7,
+      "legendary": false
+    },
+    "760": {
+      "name": "Chelours",
+      "types": [
+        "normal",
+        "fighting"
+      ],
+      "generation": 7,
+      "legendary": false
+    },
+    "761": {
+      "name": "Croquine",
+      "types": [
+        "grass"
+      ],
+      "generation": 7,
+      "legendary": false
+    },
+    "762": {
+      "name": "Candine",
+      "types": [
+        "grass"
+      ],
+      "generation": 7,
+      "legendary": false
+    },
+    "763": {
+      "name": "Sucreine",
+      "types": [
+        "grass"
+      ],
+      "generation": 7,
+      "legendary": false
+    },
+    "765": {
+      "name": "Gouroutan",
+      "types": [
+        "normal",
+        "psychic"
+      ],
+      "generation": 7,
+      "legendary": false
+    },
+    "766": {
+      "name": "Quartermac",
+      "types": [
+        "fighting"
+      ],
+      "generation": 7,
+      "legendary": false
+    },
+    "767": {
+      "name": "Sovkipou",
+      "types": [
+        "bug",
+        "water"
+      ],
+      "generation": 7,
+      "legendary": false
+    },
+    "768": {
+      "name": "Sarmuraï",
+      "types": [
+        "bug",
+        "water"
+      ],
+      "generation": 7,
+      "legendary": false
+    },
+    "769": {
+      "name": "Bacabouh",
+      "types": [
+        "ghost",
+        "ground"
+      ],
+      "generation": 7,
+      "legendary": false
+    },
+    "770": {
+      "name": "Trépassable",
+      "types": [
+        "ghost",
+        "ground"
+      ],
+      "generation": 7,
+      "legendary": false
+    },
+    "771": {
+      "name": "Concombaffe",
+      "types": [
+        "water"
+      ],
+      "generation": 7,
+      "legendary": false
+    },
+    "772": {
+      "name": "Type:0",
+      "types": [
+        "normal"
+      ],
+      "generation": 7,
+      "legendary": true
+    },
+    "773": {
+      "name": "Silvallié",
+      "types": [
+        "normal"
+      ],
+      "generation": 7,
+      "legendary": true
+    },
+    "774": {
+      "name": "Météno",
+      "types": [
+        "rock",
+        "flying"
+      ],
+      "generation": 7,
+      "legendary": false
+    },
+    "775": {
+      "name": "Dodoala",
+      "types": [
+        "normal"
+      ],
+      "generation": 7,
+      "legendary": false
+    },
+    "776": {
+      "name": "Boumata",
+      "types": [
+        "fire",
+        "dragon"
+      ],
+      "generation": 7,
+      "legendary": false
+    },
+    "777": {
+      "name": "Togedemaru",
+      "types": [
+        "electric",
+        "steel"
+      ],
+      "generation": 7,
+      "legendary": false
+    },
+    "778": {
+      "name": "Mimiqui",
+      "types": [
+        "ghost",
+        "fairy"
+      ],
+      "generation": 7,
+      "legendary": false
+    },
+    "779": {
+      "name": "Denticrisse",
+      "types": [
+        "water",
+        "psychic"
+      ],
+      "generation": 7,
+      "legendary": false
+    },
+    "793": {
+      "name": "Zéroïd",
+      "types": [
+        "rock",
+        "poison"
+      ],
+      "generation": 7,
+      "legendary": false
+    },
+    "796": {
+      "name": "Câblifère",
+      "types": [
+        "electric"
+      ],
+      "generation": 7,
+      "legendary": false
+    },
+    "804": {
+      "name": "Mandrillon",
+      "types": [
+        "poison",
+        "dragon"
+      ],
+      "generation": 7,
+      "legendary": false
+    },
+    "814": {
+      "name": "Lapyro",
+      "types": [
+        "fire"
+      ],
+      "generation": 8,
+      "legendary": false
+    },
+    "819": {
+      "name": "Rongourmand",
+      "types": [
+        "normal"
+      ],
+      "generation": 8,
+      "legendary": false
+    },
+    "836": {
+      "name": "Fulgudog",
+      "types": [
+        "electric"
+      ],
+      "generation": 8,
+      "legendary": false
+    },
+    "846": {
+      "name": "Embrochet",
+      "types": [
+        "water"
+      ],
+      "generation": 8,
+      "legendary": false
+    },
+    "848": {
+      "name": "Toxizap",
+      "types": [
+        "electric",
+        "poison"
+      ],
+      "generation": 8,
+      "legendary": false
+    },
+    "853": {
+      "name": "Krakos",
+      "types": [
+        "fighting"
+      ],
+      "generation": 8,
+      "legendary": false
+    },
+    "856": {
+      "name": "Bibichut",
+      "types": [
+        "psychic"
+      ],
+      "generation": 8,
+      "legendary": false
+    },
+    "857": {
+      "name": "Chapotus",
+      "types": [
+        "psychic"
+      ],
+      "generation": 8,
+      "legendary": false
+    },
+    "858": {
+      "name": "Sorcilence",
+      "types": [
+        "psychic",
+        "fairy"
+      ],
+      "generation": 8,
+      "legendary": false
+    },
+    "859": {
+      "name": "Grimalin",
+      "types": [
+        "dark",
+        "fairy"
+      ],
+      "generation": 8,
+      "legendary": false
+    },
+    "860": {
+      "name": "Fourbelin",
+      "types": [
+        "dark",
+        "fairy"
+      ],
+      "generation": 8,
+      "legendary": false
+    },
+    "861": {
+      "name": "Angoliath",
+      "types": [
+        "dark",
+        "fairy"
+      ],
+      "generation": 8,
+      "legendary": false
+    },
+    "862": {
+      "name": "Ixon",
+      "types": [
+        "dark",
+        "normal"
+      ],
+      "generation": 8,
+      "legendary": false
+    },
+    "863": {
+      "name": "Berserkatt",
+      "types": [
+        "steel"
+      ],
+      "generation": 8,
+      "legendary": false
+    },
+    "864": {
+      "name": "Corayôme",
+      "types": [
+        "ghost"
+      ],
+      "generation": 8,
+      "legendary": false
+    },
+    "865": {
+      "name": "Palarticho",
+      "types": [
+        "fighting"
+      ],
+      "generation": 8,
+      "legendary": false
+    },
+    "866": {
+      "name": "M. Glaquette",
+      "types": [
+        "ice",
+        "psychic"
+      ],
+      "generation": 8,
+      "legendary": false
+    }
+  }
+}

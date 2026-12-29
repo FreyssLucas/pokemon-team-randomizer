@@ -1,5 +1,5 @@
 const { pokemon, types, themes } = window.PokeTeamData;
-const { filterPokemon, drawTeam, replacePokemon, createSavedTeam, normalizeText } = window.PokeTeamUtils;
+const { filterPokemon, drawTeam, spriteUrl, replacePokemon, createSavedTeam, normalizeText } = window.PokeTeamUtils;
 
 const STORAGE_KEY = "poketeam-lab-saved-v1";
 const defaultFilters = () => ({ query: "", types: [], generation: "all", theme: "all", legendaryOnly: false });
@@ -83,10 +83,6 @@ function typeLabel(type) {
 
 function typeBadges(pokemonItem) {
   return pokemonItem.types.map((type) => `<span class="type-badge type-${type}">${escapeHtml(typeLabel(type))}</span>`).join("");
-}
-
-function spriteUrl(pokemonItem) {
-  return `https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/${pokemonItem.id}.png`;
 }
 
 function pokemonInitial(pokemonItem) {

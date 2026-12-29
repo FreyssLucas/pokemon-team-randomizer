@@ -27,4 +27,6 @@ Puis ouvrez `http://localhost:8000`.
 npm test
 ```
 
-Les tests couvrent le tirage, les filtres, les thèmes, le remplacement manuel et la structure des teams sauvegardées. Aucune dépendance externe n'est nécessaire pour l'application ou les tests.
+Les tests couvrent le tirage sans doublon et sans mutation, les filtres, les thèmes, le remplacement manuel et la structure des teams sauvegardées. Ils comparent aussi chaque fiche à un instantané de référence PokeAPI (noms français, types, génération et statut), vérifient que le sprite utilise le même identifiant et contrôlent les tags des starters. Aucune dépendance externe n'est nécessaire pour l'application ou les tests.
+
+La référence de test est figée dans `tests/fixtures/pokemon-reference.json` à partir du commit PokeAPI `acf7a9d3a061c6865648e8dc6ce970ae664962fc`. L'identifiant reste la clé commune entre le nom, les types et l'image : toute incohérence fait échouer les tests.
