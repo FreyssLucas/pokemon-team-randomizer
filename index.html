@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#111426">
+    <meta name="description" content="Tirez, filtrez, échangez et sauvegardez vos équipes Pokémon.">
+    <title>PokéTeam lab — Ta team, ton sort</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <div class="ambient ambient-one" aria-hidden="true"></div>
+    <div class="ambient ambient-two" aria-hidden="true"></div>
+    <header class="topbar">
+      <a class="brand" href="./" aria-label="PokéTeam lab, accueil">
+        <span class="brand-ball" aria-hidden="true"><span></span></span>
+        <span>PokéTeam<span class="brand-accent">lab</span></span>
+      </a>
+      <div class="topbar-meta"><span class="status-dot" aria-hidden="true"></span> Votre Pokédex personnel</div>
+    </header>
+
+    <main class="page">
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">LE HASARD A TOUJOURS SA PLACE EN ÉQUIPE</p>
+          <h1>Ta team.<br><span>Sans hésiter.</span></h1>
+          <p class="hero-description">Tirez une équipe de 1 à 6 Pokémon, donnez-lui un thème, échangez vos trouvailles et gardez vos favorites.</p>
+        </div>
+        <div class="hero-card">
+          <div class="hero-card-top"><span class="mini-label">POKÉDEX LOCAL</span><span class="spark" aria-hidden="true">✦</span></div>
+          <strong id="pool-count">—</strong>
+          <span class="hero-card-label">Pokémon disponibles</span>
+          <div class="hero-card-line"></div>
+          <p>Des équipes uniques, à chaque tirage.</p>
+        </div>
+      </section>
+
+      <section class="control-grid" aria-label="Contrôles du tirage">
+        <article class="panel draw-panel">
+          <div class="panel-heading">
+            <div><p class="section-kicker">01 / LE TIRAGE</p><h2>Construis ta team</h2></div>
+            <span class="heading-icon" aria-hidden="true">✦</span>
+          </div>
+          <div class="size-control">
+            <div class="label-row"><label for="team-size">Taille de l'équipe</label><output id="team-size-output" for="team-size">4 Pokémon</output></div>
+            <input id="team-size" type="range" min="1" max="6" value="4" step="1">
+            <div class="size-marks" aria-hidden="true"><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span></div>
+          </div>
+          <div class="button-row">
+            <button id="draw-team" class="button button-primary" type="button"><span aria-hidden="true">↻</span> Tirer une équipe</button>
+            <button id="reset-filters" class="button button-ghost" type="button">Réinitialiser</button>
+          </div>
+          <p id="draw-hint" class="hint">Le tirage respecte vos filtres et ne donne jamais deux fois le même Pokémon.</p>
+        </article>
+
+        <article class="panel filters-panel">
+          <div class="panel-heading">
+            <div><p class="section-kicker">AFFINER</p><h2>Tes filtres</h2></div>
+            <button id="toggle-filters" class="icon-button" type="button" aria-expanded="true" aria-controls="filters-content" aria-label="Masquer les filtres">−</button>
+          </div>
+          <div id="filters-content" class="filters-content">
+            <label class="search-label" for="search-input">Rechercher</label>
+            <div class="search-wrap"><span aria-hidden="true">⌕</span><input id="search-input" type="search" placeholder="Nom d'un Pokémon..." autocomplete="off"></div>
+            <div class="filter-row"><label for="generation-filter">Génération</label><select id="generation-filter"><option value="all">Toutes</option><option value="1">Génération 1</option><option value="2">Génération 2</option><option value="3">Génération 3</option><option value="4">Génération 4</option><option value="5">Génération 5</option><option value="6">Génération 6</option><option value="7">Génération 7</option><option value="8">Génération 8</option></select></div>
+            <div class="filter-row checkbox-row"><input id="legendary-filter" type="checkbox"><label for="legendary-filter">Uniquement les légendaires</label></div>
+            <div class="type-filter"><span class="filter-label">Types</span><div id="type-filters" class="type-filters"></div></div>
+          </div>
+        </article>
+      </section>
+
+      <section class="panel themes-panel">
+        <div class="panel-heading">
+          <div><p class="section-kicker">02 / LES THÈMES</p><h2>Une ambiance, une team</h2></div>
+          <span class="heading-icon" aria-hidden="true">◇</span>
+        </div>
+        <div id="theme-grid" class="theme-grid"></div>
+      </section>
+
+      <section id="current-team-section" class="panel team-panel">
+        <div class="panel-heading team-heading">
+          <div><p class="section-kicker">03 / TA SÉLECTION</p><h2>Votre équipe</h2></div>
+          <div class="team-heading-meta"><span id="team-count" class="count-badge">0/6</span><span id="active-theme-label" class="theme-label">Libre</span></div>
+        </div>
+        <div id="team-grid" class="team-grid"></div>
+        <div id="team-empty" class="empty-state" hidden>
+          <span class="empty-icon" aria-hidden="true">✦</span>
+          <h3>Votre team attend son premier Pokémon</h3>
+          <p>Lancez un tirage pour laisser le sort composer votre équipe.</p>
+          <button id="empty-draw" class="button button-primary" type="button">Faire un tirage</button>
+        </div>
+        <div class="team-actions">
+          <button id="save-team" class="button button-secondary" type="button" disabled>☆ Sauvegarder cette team</button>
+          <button id="clear-team" class="button button-ghost" type="button" disabled>Effacer</button>
+          <span class="selection-hint">Cliquez sur un Pokémon pour le sélectionner pour un échange.</span>
+        </div>
+      </section>
+
+      <section class="panel trade-panel">
+        <div class="panel-heading">
+          <div><p class="section-kicker">04 / LE TROC</p><h2>Échange avec une autre team</h2></div>
+          <button id="draw-team-b" class="button button-small button-ghost" type="button">↻ Nouvelle équipe B</button>
+        </div>
+        <p class="section-description">Sélectionnez un Pokémon dans chaque équipe, puis échangez-les.</p>
+        <div class="trade-board">
+          <div class="trade-column">
+            <div class="trade-column-heading"><h3>Votre team</h3><span id="trade-a-count">0 Pokémon</span></div>
+            <div id="trade-a-list" class="trade-list"></div>
+          </div>
+          <div class="trade-symbol" aria-hidden="true">⇄</div>
+          <div class="trade-column">
+            <div class="trade-column-heading"><h3>Équipe B</h3><span id="trade-b-count">0 Pokémon</span></div>
+            <div id="trade-b-list" class="trade-list"></div>
+          </div>
+        </div>
+        <div class="trade-actions"><p id="trade-selection">Les sélections apparaîtront ici.</p><button id="confirm-trade" class="button button-primary" type="button" disabled>Confirmer l'échange</button></div>
+      </section>
+
+      <section class="panel saved-panel">
+        <div class="panel-heading">
+          <div><p class="section-kicker">05 / VOTRE COLLECTION</p><h2>Mes teams sauvegardées</h2></div>
+          <span id="saved-count" class="count-badge">0</span>
+        </div>
+        <div id="saved-list" class="saved-list"></div>
+        <div id="saved-empty" class="empty-state compact">
+          <span class="empty-icon" aria-hidden="true">☆</span>
+          <h3>Votre collection est vide</h3>
+          <p>Sauvegardez une team pour la retrouver ici, même après avoir fermé la page.</p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer"><span>PokéTeam lab</span><span>Fait pour jouer, collectionner et recommencer.</span></footer>
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+    <dialog id="save-dialog" class="save-dialog">
+      <form id="save-form">
+        <div class="dialog-heading"><p class="section-kicker">NOUVELLE FICHE</p><h2>Nommer cette team</h2></div>
+        <label for="save-name">Nom de l'équipe</label>
+        <input id="save-name" name="name" maxlength="60" required placeholder="Ex. Équipe Kanto" autocomplete="off">
+        <div class="dialog-actions"><button id="cancel-save" class="button button-ghost" type="button">Annuler</button><button class="button button-primary" type="submit">Sauvegarder</button></div>
+      </form>
+    </dialog>
+
+    <script src="data.js"></script>
+    <script src="team-utils.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
