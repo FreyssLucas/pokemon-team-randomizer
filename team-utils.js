@@ -46,15 +46,13 @@
     return shuffled.slice(0, Math.min(requested, shuffled.length));
   }
 
-  function swapPokemon(teamA, teamB, indexA, indexB) {
-    const validA = Number.isInteger(indexA) && indexA >= 0 && indexA < teamA.length;
-    const validB = Number.isInteger(indexB) && indexB >= 0 && indexB < teamB.length;
-    if (!validA || !validB) throw new RangeError("Sélection d'échange invalide");
-
-    const nextA = [...teamA];
-    const nextB = [...teamB];
-    [nextA[indexA], nextB[indexB]] = [nextB[indexB], nextA[indexA]];
-    return { teamA: nextA, teamB: nextB };
+  function replacePokemon(team, index, replacement) {
+    if (!Number.isInteger(index) || index < 0 || index >= team.length) throw new RangeError("Remplacement invalide");
+    if (!replacement || !Number.isInteger(replacement.id)) throw new TypeError("Pokémon de remplacement invalide");
+    if (team.some((item, itemIndex) => itemIndex !== index && item.id === replacement.id)) throw new Error("Ce Pokémon est déjà dans l'équipe");
+    const nextTeam = [...team];
+    nextTeam[index] = replacement;
+    return nextTeam;
   }
 
   function createSavedTeam(team, name, id, createdAt) {
@@ -67,5 +65,5 @@
     };
   }
 
-  return { normalizeText, filterPokemon, drawTeam, swapPokemon, createSavedTeam };
+  return { normalizeText, filterPokemon, drawTeam, replacePokemon, createSavedTeam };
 });
